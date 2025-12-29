@@ -1,0 +1,30 @@
+{
+    "name": "ai-town-backend",
+    "version": "1.0.0",
+    "description": "AI Town Backend - Generative Agents System",
+    "main": "src/index.ts",
+    "scripts": {
+        "dev": "wrangler dev",
+        "deploy": "wrangler deploy",
+        "test": "vitest",
+        "test:watch": "vitest --watch",
+        "db:init": "wrangler d1 execute ai-town-db --file=./schema.sql",
+        "db:migrate": "wrangler d1 migrations apply ai-town-db"
+    },
+    "keywords": [
+        "ai",
+        "agents",
+        "cloudflare-workers"
+    ],
+    "author": "",
+    "license": "MIT",
+    "devDependencies": {
+        "@cloudflare/workers-types": "^4.20241218.0",
+        "typescript": "^5.7.2",
+        "vitest": "^2.1.8",
+        "wrangler": "^3.94.0"
+    },
+    "dependencies": {
+        "itty-router": "^5.0.18"
+    }
+}

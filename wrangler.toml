@@ -1,0 +1,29 @@
+name = "ai-town-backend"
+main = "src/index.ts"
+compatibility_date = "2024-12-29"
+
+# D1 Database for agents and memories
+[[d1_databases]]
+binding = "DB"
+database_name = "ai-town-db"
+database_id = "1728e604-7a57-483e-b908-a0bf54516fc6"
+
+# KV for vector index storage
+[[kv_namespaces]]
+binding = "VECTOR_KV"
+id = "25d97d98062344728292b51323c199a1"
+
+# KV for daily plans cache
+[[kv_namespaces]]
+binding = "PLANS_KV"
+id = "0c48cc5af93543149ed9eb33628ff636"
+
+# R2 for future storage needs
+[[r2_buckets]]
+binding = "STORAGE"
+bucket_name = "ai-town-storage"
+
+# Service Binding for Chat API
+[[services]]
+binding = "AI_BACKEND"
+service = "unified-ai-backend"
